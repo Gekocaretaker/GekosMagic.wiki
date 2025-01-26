@@ -1,6 +1,6 @@
 Geko's Magic adds alchemy recipes through data packs, which allows users to customize their game.
 
-The recipes are added in the path _data/\<namespace\>/alchemy/<identifier>.json_. The reason for the recipes being out of the recipe folder is due to a skill issue on my end. I hope to possibly fix it in the future.
+The recipes are added in the path _data/\<namespace\>/alchemy/\<identifier\>.json_. The reason for the recipes being out of the recipe folder is due to a skill issue on my end. I hope to possibly fix it in the future.
 
 ### Elixir
 The first recipe is elixirs. This allows you to convert one elixir to another. Here is an example:
