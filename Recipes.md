@@ -53,7 +53,7 @@ The third recipe type, this version replaces the custom recipe type with basic. 
         "translation": "this_is.bad"
     }
 
-The _from_ property should be an elixir, and the _to_ property should be an elixir component. _translation_ should be a combination of lowercase letters, underscores, and periods. This will be used to create translation keys of _item.gekosmagic.<elixir item id>.custom.<translation>_. Since there are 8 elixir items, you will need to make 8 translation keys per translation.
+The _from_ property should be an elixir, and the _to_ property should be an elixir component. _translation_ should be a combination of lowercase letters, underscores, and periods. This will be used to create translation keys of _item.gekosmagic.\<elixir item id\>.custom.\<translation\>_. Since there are 8 elixir items, you will need to make 8 translation keys per translation.
 
 ### Advanced
 The final recipe type, it converts a custom elixir to another custom elixir.
