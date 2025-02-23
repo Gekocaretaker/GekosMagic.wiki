@@ -3,6 +3,7 @@
 If you are a mod developer and want to add your own essences, you can register a new essence using the ESSENCES registry. You will also need to have a background texture, a fill texture, a item tag in _data/\<modid\>/item/essence/\<identifier\>.json_, and a essence resource file.
 
 The item tag is used to keep track of what items can be converted into that essence. It is recommended that you have a translation key for the item tag.
+Make sure to reference this new tag in _data/gekosmagic/item/essences.json_.
 
 ### Resource File
 
